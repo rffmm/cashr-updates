@@ -10,15 +10,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download latest APK from GitHub release
-        run: |
-          set -e
-          APK_URL=$(python3 -c "import json;print(json.load(open('hosting/public/update.json'))['apkUrl'])")
-          APK_NAME=$(basename "$APK_URL")
-          VERSION=$(python3 -c "import json;print(json.load(open('hosting/public/update.json'))['version'])")
-          curl -fL -o "hosting/public/$APK_NAME" "https://github.com/${{ github.repository }}/releases/download/v$VERSION/$APK_NAME"
-          ls -l hosting/public/
-          sha256sum "hosting/public/$APK_NAME"
       - name: Deploy to Firebase Hosting
         working-directory: hosting
         env:
