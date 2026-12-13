@@ -1,0 +1,30 @@
+name: Deploy CashR updates to Firebase Hosting
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'hosting/**'
+      - '.github/workflows/deploy-firebase.yml'
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download latest APK from GitHub release
+        run: |
+          set -e
+          APK_URL=$(python3 -c "import json;print(json.load(open('hosting/public/update.json'))['apkUrl'])")
+          APK_NAME=$(basename "$APK_URL")
+          VERSION=$(python3 -c "import json;print(json.load(open('hosting/public/update.json'))['version'])")
+          curl -fL -o "hosting/public/$APK_NAME" "https://github.com/${{ github.repository }}/releases/download/v$VERSION/$APK_NAME"
+          ls -l hosting/public/
+          sha256sum "hosting/public/$APK_NAME"
+      - name: Deploy to Firebase Hosting
+        working-directory: hosting
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          set -e
+          printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "$RUNNER_TEMP/sa.json"
+          export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json"
+          npx -y firebase-tools@latest deploy --only hosting --project cashr-64c56 --non-interactive
