@@ -1,9 +1,9 @@
 {
-  "version": "2.7.4",
-  "name": "CashR v2.7.4",
-  "notes": "• المبلغ يظهر في تذكير واتساب حتى لو الأرصدة مخفية\n• شكل جديد صغير لتذكير الحساب\n• فئات العملاء: بلاتينيوم ودايموند وجولد وعام\n• فلترة وترتيب حسب الفئة والمبلغ والاسم",
-  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.7.4/CashR-v2.7.4.apk",
-  "apkName": "CashR-v2.7.4.apk",
-  "apkSize": 32806109,
-  "apkSha256": "fe89f6de7ae3fdca5b541f08dce5a16dd919d0d27598c379563de96532fd9db1"
+  "version": "2.7.5",
+  "name": "CashR v2.7.5",
+  "notes": "• شارة فئة ثلاثية الأبعاد: تاج دهبي للجولد، ألماسة للدايموند، درع فضي للبلاتينيوم\n• الشارة من غير اسم الفئة، وإطار الكارت بلون الشارة\n• كارت الرصيد الحالي: الشارة مكان العملات وإطاره بلونها",
+  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.7.5/CashR-v2.7.5.apk",
+  "apkName": "CashR-v2.7.5.apk",
+  "apkSize": 32881845,
+  "apkSha256": "30bbd5f0e43d30766bf959985e6dc516169997deb13b96e0de5989d460038bde"
 }
