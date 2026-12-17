@@ -1,9 +1,9 @@
 {
-  "version": "2.7.3",
-  "name": "CashR v2.7.3",
-  "notes": "• تحديثات التطبيق بقت أسرع وأثبت من قناة جديدة\n• تحسينات عامة في الأداء والاستقرار\n• إصلاحات بسيطة",
-  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.7.3/CashR-v2.7.3.apk",
-  "apkName": "CashR-v2.7.3.apk",
-  "apkSize": 32789725,
-  "apkSha256": "ab3e0e813ad9e2409ef04a0e1158aac428bafc03cbaac9cf2b27c90ac546b7c7"
+  "version": "2.7.4",
+  "name": "CashR v2.7.4",
+  "notes": "• المبلغ يظهر في تذكير واتساب حتى لو الأرصدة مخفية\n• شكل جديد صغير لتذكير الحساب\n• فئات العملاء: بلاتينيوم ودايموند وجولد وعام\n• فلترة وترتيب حسب الفئة والمبلغ والاسم",
+  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.7.4/CashR-v2.7.4.apk",
+  "apkName": "CashR-v2.7.4.apk",
+  "apkSize": 32806109,
+  "apkSha256": "fe89f6de7ae3fdca5b541f08dce5a16dd919d0d27598c379563de96532fd9db1"
 }
