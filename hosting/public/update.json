@@ -1,9 +1,9 @@
 {
-  "version": "2.7.9",
-  "name": "CashR v2.7.9",
-  "notes": "• كل كلمات السر داخل التطبيق بقت ٤ أرقام بس (غير كلمة سر تسجيل الدخول): الرقم السري والخزنة السرية\n• الخزنة القديمة: افتحها مرة بالكلمة القديمة وبعدين اختار رقم ٤ أرقام، وملفاتك زي ما هي مش هتضيع",
-  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.7.9/CashR-v2.7.9.apk",
-  "apkName": "CashR-v2.7.9.apk",
-  "apkSize": 32898633,
-  "apkSha256": "e2d488c914afb1433b416b1f10a0161f0ea77b6adfcfa143e2d8a5acd0011d16"
+  "version": "2.8.0",
+  "name": "CashR v2.8.0",
+  "notes": "• نافذة الخزنة السرية بقت زجاجية ثلاثية الأبعاد بهوية CashR، نفس تصميم المعاينة المعتمدة بالظبط\n• ٤ مربعات كبيرة تتجمع ٢×٢، خطوط مضيئة تحت المربعات، وشاشة نجاح «تم التحقق بنجاح»\n• الرقم الغلط: المربعات تحمر واحدة واحدة مع اهتزاز وعدّاد محاولات",
+  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.8.0/CashR-v2.8.0.apk",
+  "apkName": "CashR-v2.8.0.apk",
+  "apkSize": 32915017,
+  "apkSha256": "1acbc25ae364c48e7c36f6887d81c17d281ee59bfd75e09f7f0b160f7da07f64"
 }
