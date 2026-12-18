@@ -1,9 +1,11 @@
 {
-  "version": "2.8.1",
-  "name": "CashR v2.8.1",
-  "notes": "• حماية ضد العبث وإعادة التوقيع: التطبيق بيتحقق من توقيعه الرسمي قبل ما يفتح، وأي نسخة معدلة أو موقعة بمفتاح تاني بتقف\n• تشويش أقوى على الكود ونصوص حساسة مشفرة\n• كشف أدوات الاختراق وقت التشغيل والديبجر في نسخة النشر",
-  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.8.1/CashR-v2.8.1.apk",
-  "apkName": "CashR-v2.8.1.apk",
-  "apkSize": 32882249,
-  "apkSha256": "3d25245f377d7c58c5db1c693f2e640fc432d507304b198017a04ec7e189e42a"
+  "version": "2.8.2",
+  "versionCode": 2034,
+  "name": "CashR v2.8.2",
+  "notes": "• حماية ضد العبث موزعة في أماكن متعددة، مش بوابة واحدة\n• مكتبة Native ونصوص مشفرة AES مرتبطة بالتوقيع الرسمي\n• لا تغيير في الواجهة أو الميزات، والبيانات زي ما هي",
+  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.8.2/CashR-v2.8.2.apk",
+  "apkName": "CashR-v2.8.2.apk",
+  "apkSize": 32931555,
+  "apkSha256": "47cd1526e168516fa8bc75af7370e67b82c603046ed00d4eaa614c628132cee1",
+  "dexSha256": "425a7ae9d5f3262299c53953a4b4b16ccb877cd8c1fb564b207a22059be5e40c"
 }
