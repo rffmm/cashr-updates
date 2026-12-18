@@ -1,9 +1,9 @@
 {
-  "version": "2.7.8",
-  "name": "CashR v2.7.8",
-  "notes": "• إصلاح التحديث الداخلي: GitHub غيّر دومين تنزيل الإصدارات، والنسخة دي بتقبله فالتحديث من جوه التطبيق يرجع يشتغل\n• حركة الرقم السري الزجاجية وحارس الغلطة من v2.7.7",
-  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.7.8/CashR-v2.7.8.apk",
-  "apkName": "CashR-v2.7.8.apk",
-  "apkSize": 32898629,
-  "apkSha256": "f751f0ae614a34fcbcff315e8e924b3e4529ef504697ebf8a09993082efc8276"
+  "version": "2.7.9",
+  "name": "CashR v2.7.9",
+  "notes": "• كل كلمات السر داخل التطبيق بقت ٤ أرقام بس (غير كلمة سر تسجيل الدخول): الرقم السري والخزنة السرية\n• الخزنة القديمة: افتحها مرة بالكلمة القديمة وبعدين اختار رقم ٤ أرقام، وملفاتك زي ما هي مش هتضيع",
+  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.7.9/CashR-v2.7.9.apk",
+  "apkName": "CashR-v2.7.9.apk",
+  "apkSize": 32898633,
+  "apkSha256": "e2d488c914afb1433b416b1f10a0161f0ea77b6adfcfa143e2d8a5acd0011d16"
 }
