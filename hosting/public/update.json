@@ -1,9 +1,9 @@
 {
-  "version": "2.7.7",
-  "name": "CashR v2.7.7",
-  "notes": "• حركة زجاجية جديدة للرقم السري وكلمة سر الخزنة: المربعات تتجمع وتتحقق بعلامة خضراء، والغلط بيظهر أحمر مع عدّاد المحاولات\n• حارس الغلطة: تنبيه صوتي بالعامية قبل حفظ عملية شكلها غلطة (تكرار نفس المبلغ النهاردة، صفر زيادة، أو دفعة أكبر من الرصيد) — والحفظ عمره ما بيتمنع",
-  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.7.7/CashR-v2.7.7.apk",
-  "apkName": "CashR-v2.7.7.apk",
-  "apkSize": 32898633,
-  "apkSha256": "65d53fb6c635f15c91fa3d5a830f136ff5fa72153b81b8e34ecfe0ce75db580f"
+  "version": "2.7.8",
+  "name": "CashR v2.7.8",
+  "notes": "• إصلاح التحديث الداخلي: GitHub غيّر دومين تنزيل الإصدارات، والنسخة دي بتقبله فالتحديث من جوه التطبيق يرجع يشتغل\n• حركة الرقم السري الزجاجية وحارس الغلطة من v2.7.7",
+  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.7.8/CashR-v2.7.8.apk",
+  "apkName": "CashR-v2.7.8.apk",
+  "apkSize": 32898629,
+  "apkSha256": "f751f0ae614a34fcbcff315e8e924b3e4529ef504697ebf8a09993082efc8276"
 }
