@@ -1,11 +1,11 @@
 {
-  "version": "2.8.5",
-  "versionCode": 2037,
-  "name": "CashR v2.8.5",
-  "notes": "• إصلاح التحديث الداخلي اللي كان بيقف قبل التنزيل\n• رسالة التحديث بترجع تظهر لما ترجع للتطبيق\n• كود خطأ واضح لو التنزيل وقف\n• تحسينات أمان عامة",
-  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.8.5/CashR-v2.8.5.apk",
-  "apkName": "CashR-v2.8.5.apk",
+  "version": "2.8.6",
+  "versionCode": 2038,
+  "name": "CashR v2.8.6",
+  "notes": "• حل مشكلة التحديث الداخلي نهائيًا وحماية من تكرارها\n• إعادة محاولة تلقائية لو التنزيل وقف لحظيًا\n• فحص أمني كامل للتطبيق والموقع\n• تحسينات أمان عامة",
+  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.8.6/CashR-v2.8.6.apk",
+  "apkName": "CashR-v2.8.6.apk",
   "apkSize": 32932187,
-  "apkSha256": "1a9a4f5daed3c39a505244f063ac35cf676153267afb488940a35d3400e69ae0",
-  "dexSha256": "250d07701c00acd621cedc36207f5b38982ecab028aff34481778a9ed9c5399b"
+  "apkSha256": "0a470e07cfda688e4d96643e9681d62e4af5cc91745aafafa5202c08b7cd7619",
+  "dexSha256": "43aacf9ab3d44547bf792447848e11a0c4ef825c39334bcee2df6f05f406744a"
 }
