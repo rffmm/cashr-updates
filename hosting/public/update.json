@@ -1,12 +1,12 @@
 {
-  "version": "2.8.7",
-  "versionCode": 2039,
-  "name": "CashR v2.8.7",
-  "notes": "• تنزيل التحديث في الخلفية بيكمل من مكان ما وقف لو التطبيق اتقفل\n• مصدر تنزيل بديل رسمي لو المصدر الأول وقع\n• تحسينات أمان للموقع\n• إصلاحات بسيطة",
-  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.8.7/CashR-v2.8.7.apk",
-  "fallbackApkUrl": "https://github.com/rffmm/rffmm.github.io/releases/download/cashr-v2.8.7/CashR-v2.8.7.apk",
-  "apkName": "CashR-v2.8.7.apk",
-  "apkSize": 32932191,
-  "apkSha256": "82e276a33b953713923563c589a05a464605e19d0ca17d826a4b2691bceac735",
-  "dexSha256": "534e96548d6456463fd65fca601e207edcb3d8d2896d89f3904c06321ec96520"
+  "version": "2.8.8",
+  "versionCode": 2040,
+  "name": "CashR v2.8.8",
+  "notes": "• إصلاح زر الدخول كضيف: بيشتغل حتى لو فيه حساب سابق على الجهاز\n• لو حصلت مشكلة في الدخول كضيف هتظهر رسالة واضحة بدل الصمت\n• إصلاحات بسيطة",
+  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.8.8/CashR-v2.8.8.apk",
+  "fallbackApkUrl": "https://github.com/rffmm/rffmm.github.io/releases/download/cashr-v2.8.8/CashR-v2.8.8.apk",
+  "apkName": "CashR-v2.8.8.apk",
+  "apkSize": 32932187,
+  "apkSha256": "90972e90b8c077a00b2e74e33c3967a0cbe5ba3c75ed46fab26bc33902f4f701",
+  "dexSha256": "c0f08b93d25fde63934a4688a9aaf8d00b43667e7bdf8a75b88cf076b7099f8a"
 }
