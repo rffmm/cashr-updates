@@ -1,11 +1,11 @@
 {
-  "version": "2.8.4",
-  "versionCode": 2036,
-  "name": "CashR v2.8.4",
-  "notes": "• لمسة تصميم دافئة وزجاجية على نفس الشاشات\n• روابط التواصل مؤكدة في الإعدادات وحول التطبيق\n• معلومات الخصوصية والأمن والخزنة السرية وحقوق الملكية",
-  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.8.4/CashR-v2.8.4.apk",
-  "apkName": "CashR-v2.8.4.apk",
-  "apkSize": 32932351,
-  "apkSha256": "c550a65045aecd0ccf9f6c7cdfae6b997c6a79735c23377d549d48522371ee4a",
-  "dexSha256": "1533c1cb4d11fc2116d04736cdfcc9264e9ca8c98708c9b6222b04a23d080599"
+  "version": "2.8.5",
+  "versionCode": 2037,
+  "name": "CashR v2.8.5",
+  "notes": "• إصلاح التحديث الداخلي اللي كان بيقف قبل التنزيل\n• رسالة التحديث بترجع تظهر لما ترجع للتطبيق\n• كود خطأ واضح لو التنزيل وقف\n• تحسينات أمان عامة",
+  "apkUrl": "https://github.com/rffmm/cashr-updates/releases/download/v2.8.5/CashR-v2.8.5.apk",
+  "apkName": "CashR-v2.8.5.apk",
+  "apkSize": 32932187,
+  "apkSha256": "1a9a4f5daed3c39a505244f063ac35cf676153267afb488940a35d3400e69ae0",
+  "dexSha256": "250d07701c00acd621cedc36207f5b38982ecab028aff34481778a9ed9c5399b"
 }
